@@ -5,7 +5,7 @@
 #include <mouse_jiggler_icons.h>
 #include <string.h>
 
-#define APP_VERSION "1.3"
+#define APP_VERSION "1.2"
 #define ERROR_MESSAGE_ROTATE_MS 5000
 
 typedef enum {
